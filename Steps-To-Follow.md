@@ -16,10 +16,9 @@ Completed steps:
    - The example-release contains a lot of configurable properties that are unnecessary for an MVP
    - Figure out how to actually run `bosh create-release` and create the release and tarball
        - Needed to grab the actual tarballs for `nginx` and `pcre` and use the `bosh add-blob` commands which will include them in the `hello-pcf-release/blobs` directory and modify the `hello-pcf-release/config/blobs.yml`
-         -  `bosh add-blob ~/Downloads/nginx-1.6.2.tar.gz nginx/nginx-1.6.2.tar.gz`
+         -  Ran: `bosh add-blob ~/Downloads/nginx-1.6.2.tar.gz nginx/nginx-1.6.2.tar.gz`
          - Updated the `hello-pcf-release/config/final.yml` to set the blobstore to local and the path to `hello-pcf-release/blobs`
-       - Ran `bosh create-release --force tarball=/tmp/hello-pcf-dev3.tgz` to create the tarball that I could add to the `hello-pcf-tile/releases` directory
-
+       - Ran `bosh create-release --force --final tarball=/tmp/hello-pcf-dev3.tgz` to create the tarball that I could add to the `hello-pcf-tile/releases` directory
 5. Include the `hello-pcf-release` and `web_server` job in the tile and pull in operator input
 6. Upload to Ops Manager and deploy.
 
