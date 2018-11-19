@@ -15,5 +15,9 @@ Completed steps:
 
 Next steps:
 
-4. Use a BOSH release with a normal job and manifest
-   - Add testing with `ops-manifest` and `planitest`
+4. Create a BOSH release ([hello-pcf-release](https://github.com/heycait/hello-pcf-tile/tree/master/hello-pcf-release)) based off of Ops Manifest Example Release
+   - The example-release contains a lot of configurable properties that are unnecessary for an MVP
+   - Figure out how to actually run `bosh create-release` and create the release and tarball
+5. Include the `hello-pcf-release` and `web_server` job in the tile and either create a new form or modify an existing one to pull operator input and put on the web page
+6. Upload to Ops Manager and deploy. See this webpage exists and shows the operator input.
+7. Add in testing with `ops-manifest` and `planitest`
