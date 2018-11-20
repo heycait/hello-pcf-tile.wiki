@@ -25,4 +25,12 @@ Completed steps:
 Next steps:
 
 7. See the deploy succeed and the web page serving up the operator configured message.
+   - How to fix this?!?!?!
+```
+Task 482 | 00:55:10 | Preparing deployment: Preparing deployment (00:00:03)
+Task 482 | 00:55:16 | Error: Unable to render instance groups for deployment. Errors are:
+ - Unable to render jobs for instance group 'web_server'. Errors are:
+   - Unable to render templates for job 'web_server'. Errors are:
+     - Error filling in template 'index.html.erb' (line 11: undefined local variable or method `operator' for #<Bosh::Template::EvaluationContext:0x00007f4ff09c73f8>)
+```
 8. Add in testing with `ops-manifest` and `planitest`
